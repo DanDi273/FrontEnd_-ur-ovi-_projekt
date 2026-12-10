@@ -1,6 +1,14 @@
 <script setup lang="ts">
+import AppHeader from './components/AppHeader.vue'
+import AppFooter from './components/AppFooter.vue'
 </script>
 
 <template>
-  <h1>Retro Vinyl Shop</h1>
+  <div class="app">
+    <AppHeader />
+    <main class="app-main">
+      <RouterView />
+    </main>
+    <AppFooter />
+  </div>
 </template>
