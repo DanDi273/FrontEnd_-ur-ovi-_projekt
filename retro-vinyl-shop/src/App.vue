@@ -7,7 +7,11 @@ import AppFooter from './components/AppFooter.vue'
   <div class="app">
     <AppHeader />
     <main class="app-main">
-      <RouterView />
+      <RouterView v-slot="{ Component }">
+        <Transition name="fade" mode="out-in">
+          <component :is="Component" />
+        </Transition>
+      </RouterView>
     </main>
     <AppFooter />
   </div>

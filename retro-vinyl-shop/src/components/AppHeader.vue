@@ -1,9 +1,12 @@
 <script setup lang="ts">
+import { useCartStore } from '../stores/cart'
+
+const cartStore = useCartStore()
 </script>
 
 <template>
   <header class="app-header">
-    <RouterLink to="/" class="logo">Retro Vinyl Shop</RouterLink>
+    <RouterLink to="/cart">Košík ({{ cartStore.totalItems }})</RouterLink>
     <nav class="nav">
       <RouterLink to="/">Domov</RouterLink>
       <RouterLink to="/catalog">Katalóg</RouterLink>
@@ -15,16 +18,19 @@
 <style scoped>
 .app-header {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
+  gap: 0.75rem;
   padding: 1rem 2rem;
   background: #222;
   color: #fff;
+  border-bottom: 4px solid #f5b301;
 }
 
 .logo {
-  font-size: 1.4rem;
-  font-weight: bold;
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
   color: #fff;
   text-decoration: none;
 }

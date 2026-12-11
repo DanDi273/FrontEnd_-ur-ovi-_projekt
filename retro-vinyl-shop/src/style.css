@@ -1,12 +1,50 @@
+:root {
+  --color-bg: #faf6ee;
+  --color-text: #222;
+  --color-dark: #222;
+  --color-accent: #f5b301;
+  --color-red: #8b1e3f;
+  --font-heading: 'Abril Fatface', Georgia, serif;
+  --font-body: 'Work Sans', Arial, sans-serif;
+}
+
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
-  background: #faf6ee;
-  color: #222;
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(0, 0, 0, 0.02) 0,
+    rgba(0, 0, 0, 0.02) 2px,
+    transparent 2px,
+    transparent 8px
+  );
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  font-weight: normal;
+  letter-spacing: 0.5px;
+}
+
+a {
+  color: var(--color-red);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
 }
 
 .app {
@@ -17,5 +55,19 @@ body {
 
 .app-main {
   flex: 1;
-  padding: 2rem;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* prechod medzi stránkami */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.2s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
 }
