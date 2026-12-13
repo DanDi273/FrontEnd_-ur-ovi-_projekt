@@ -1,5 +1,44 @@
-# Vue 3 + TypeScript + Vite
+# Retro Vinyl Shop
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Semestrálny projekt z predmetu Frontendové technológie. Internetový obchod s vinylovými platňami vytvorený vo Vue.js 3.
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+**Živá ukážka:** https://dandi273.github.io/FrontEnd_-ur-ovi-_projekt/
+
+## Funkcie
+
+- katalóg albumov s vyhľadávaním a filtrovaním podľa žánru
+- detail albumu
+- košík so zmenou množstva a odstraňovaním položiek
+- objednávkový formulár s validáciou
+- košík sa ukladá do localStorage
+
+## Technológie
+
+- Vue.js 3 (Composition API, `<script setup>`)
+- TypeScript
+- Vue Router
+- Pinia
+- Vite
+- HTML5, CSS3
+
+## Štruktúra
+
+- `src/views` – stránky
+- `src/components` – znovupoužiteľné komponenty (AlbumCard, AlbumGrid, AlbumCover, GenreFilter, PriceTag, QuantityInput, CartItemRow, OrderTable, AppHeader, AppFooter)
+- `src/stores` – Pinia stores (albums, cart)
+- `src/data` – dáta albumov
+- `src/router` – nastavenie routera
+
+## Spustenie
+
+```bash
+cd retro-vinyl-shop
+npm install
+npm run dev
+```
+
+Produkčný build: `npm run build`.
+
+## Autor
+
+Daniel Ďurčovič
